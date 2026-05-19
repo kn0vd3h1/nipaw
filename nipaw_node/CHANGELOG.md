@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.9.7](https://github.com/puniyu/nipaw/compare/node-v1.9.6...node-v1.9.7) (2026-05-19)
+
+
+### 🔧 其他更新
+
+* **deps:** update dependency @napi-rs/cli to v3.6.0 ([#121](https://github.com/puniyu/nipaw/issues/121)) ([080f30b](https://github.com/puniyu/nipaw/commit/080f30bc5a64ea5bf58a9a5ffad093f23b64ae66))
+* **deps:** update dependency @napi-rs/cli to v3.6.1 ([#123](https://github.com/puniyu/nipaw/issues/123)) ([2c24fc0](https://github.com/puniyu/nipaw/commit/2c24fc075511efb4d37ee4334694b9fd81f0f35e))
+* **deps:** update dependency @napi-rs/cli to v3.6.2 ([#132](https://github.com/puniyu/nipaw/issues/132)) ([fad84a0](https://github.com/puniyu/nipaw/commit/fad84a0e329725576431ad528129a089f67ae819))
+* **deps:** update rust crates ([8bf95a0](https://github.com/puniyu/nipaw/commit/8bf95a09447ad5082924928d3216311d228829fe))
+* **deps:** update rust crates ([#120](https://github.com/puniyu/nipaw/issues/120)) ([90e68d4](https://github.com/puniyu/nipaw/commit/90e68d412602cc42a3503cafd86a518c813d7f26))
+* **deps:** update rust crates ([#137](https://github.com/puniyu/nipaw/issues/137)) ([5bca5ce](https://github.com/puniyu/nipaw/commit/5bca5cebdb316f85fb34d38f0b746df7926edd87))
+
 ## [1.9.6](https://github.com/puniyu/nipaw/compare/node-v1.9.5...node-v1.9.6) (2026-02-03)
 
 
